@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reciclaje — Enfoque en las tapas</title>
+  <meta name="description" content="Guía completa sobre reciclaje con foco en las tapas plásticas: por qué recogerlas, cómo clasificarlas, procesos industriales, ideas DIY y espacios para jugar y compartir." />
+  <style>
+    :root{
+      --accent:#0b8457;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f6f8f9;
+      --glass: rgba(255,255,255,0.6);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f6f8f9 0%,#eef3f6 100%);color:#0f1724;line-height:1.5}
+    header{background-image:url('https://source.unsplash.com/1600x900/?recycling,bottles');background-size:cover;background-position:center;color:white;padding:56px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    .hero{backdrop-filter: blur(2px);background:rgba(3,37,65,0.45);padding:26px;border-radius:12px;box-shadow:0 6px 18px rgba(3,37,65,0.12)}
+    h1{font-size:clamp(22px,3.4vw,36px);margin:0 0 8px}
+    p.lead{color:var(--glass);margin:0 0 12px}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    a.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    main{padding:28px 0}
+    .grid{display:grid;gap:18px}
+    .two-cols{grid-template-columns:1fr 360px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,18,20,0.06)}
+    .muted{color:var(--muted)}
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{flex:1;padding:12px;border-radius:8px;background:#fbfdff;text-align:center}
+    img.responsive{width:100%;height:auto;border-radius:10px;display:block}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .accordion h3{margin:0}
+    .accordion button{width:100%;text-align:left;padding:12px;border-radius:8px;border:1px solid #e6eef5;background:white}
+    .accordion .panel{padding:12px;border-left:2px solid var(--accent);display:none;background:#fcffff;border-radius:6px}
+
+    @media(max-width:900px){.two-cols{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.gallery{grid-template-columns:1fr}}
+
+    /* small form */
+    .collect-form{display:flex;gap:8px;flex-wrap:wrap}
+    .collect-form input[type=number]{padding:8px;border-radius:8px;border:1px solid #dfe8ef;width:120px}
+    .collect-form button{padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:white}
+
+    footer{padding:20px 0;color:var(--muted);text-align:center}
+
+    /* helper for image modal */
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal img{max-width:95%;max-height:85%;border-radius:8px}
+
+    /* placeholder game link area */
+    .game-space{border:2px dashed #d1e7df;padding:16px;border-radius:10px;text-align:center}
+    .game-space a{display:inline-block;margin-top:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <h1>Reciclaje: enfoque profundo en las tapas plásticas</h1>
+      <p class="lead">Una guía completa: por qué recolectarlas, cómo clasificarlas, qué procesos siguen en la industria, proyectos creativos (DIY) y cómo puedes participar localmente.</p>
+      <nav>
+        <a class="btn" href="#por-que">¿Por qué reciclar tapas?</a>
+        <a class="btn" href="#como">Cómo reciclarlas</a>
+        <a class="btn" href="#ideas">Ideas y proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid two-cols">
+      <div>
+        <article class="card">
+          <h2 id="por-que">¿Por qué reciclar las tapas?</h2>
+          <p class="muted">Las tapas, aunque pequeñas, representan un flujo significativo de plástico polietileno (PE) y polipropileno (PP). Al reciclarlas correctamente contribuimos a:</p>
+          <ul>
+            <li>Reducir la contaminación plástica en suelos y mares.</li>
+            <li>Ahorro de recursos (menos extracción de petróleo para fabricar plástico nuevo).</li>
+            <li>Generación de materias primas secundarias para fabricar nuevos productos.</li>
+            <li>Iniciativas sociales: muchas campañas las usan para recaudar fondos mediante el reciclaje.</li>
+          </ul>
+
+          <h3>Consideraciones ambientales</h3>
+          <p class="muted">Aunque son pequeñas, las tapas pueden perderse en procesos de clasificación si se mezclan con botellas u otros materiales. Su tamaño hace que a veces terminen en filtros, ríos y, finalmente, en el mar. Recolectarlas evita que se conviertan en microplástico.</p>
+
+          <h3>Impacto social</h3>
+          <p>Programas comunitarios transforman tapas en recursos económicos: asociaciones las recogen, las entregan a plantas recicladoras y usan los fondos para proyectos como sillas de ruedas, prótesis o ayuda escolar.</p>
+
+          <div class="stats" style="margin-top:12px">
+            <div class="stat">
+              <strong>Consejo</strong>
+              <div class="muted">Separa las tapas por material cuando sea posible (PP o PE).</div>
+            </div>
+            <div class="stat">
+              <strong>Atención</strong>
+              <div class="muted">No mezcles tapas metálicas (por ejemplo de latas) con tapas plásticas.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <h2 id="como">¿Cómo reciclar tapas? — paso a paso</h2>
+          <ol>
+            <li><strong>Recolección:</strong> utiliza contenedores dedicados en casa, escuelas o puntos de acopio.</li>
+            <li><strong>Limpieza:</strong> enjuaga residuos (no es necesario esterilizar, solo eliminar restos de alimento).</li>
+            <li><strong>Clasificación:</strong> si tu planta local lo solicita, separa por tipo; sino agrúpalas con plásticos duros.</li>
+            <li><strong>Compactación:</strong> en las plantas se trituran y compactan para reducir volumen.</li>
+            <li><strong>Reciclaje:</strong> trituran, lavan y funden para extruir gránulos que servirán como materia prima.</li>
+          </ol>
+
+          <div class="accordion" style="margin-top:12px">
+            <button onclick="togglePanel(0)"><h3>Transporte y plantas recicladoras</h3></button>
+            <div class="panel">
+              <p class="muted">Las tapas viajan a centros de acopio; allí se separan contaminantes (papeles, metales). Luego se tramita su trituración y lavado antes de la extrusión. Algunos tipos de plástico se mezclan para productos menos exigentes; otros mantienen pureza para artículos técnicos.</p>
+            </div>
+            <button onclick="togglePanel(1)" style="margin-top:8px"><h3>¿Las tapas se pueden reciclar siempre?</h3></button>
+            <div class="panel">
+              <p class="muted">No todas: tapas con varias capas o recubrimientos (p. ej. algunos cierres con sellos metálicos) requieren separación manual. Lo mejor es informarte con tu punto de acopio local.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="ideas" style="margin-top:18px">
+          <h2>Ideas y proyectos (DIY) con tapas</h2>
+          <p>Las tapas pueden transformarse en arte y objetos útiles. Ideas:</p>
+          <ul>
+            <li>Murales y mosaicos educativos (colegios).</li>
+            <li>Cuadernos y marcos decorativos rellenando moldes con tapas compactadas.</li>
+            <li>Juguetes didácticos: contar, agrupar por color o tamaño.</li>
+            <li>Proyectos para recaudar fondos: sillas, macetas, figuras impresas usando material reciclado.</li>
+          </ul>
+
+          <div style="margin-top:10px">
+            <strong>Mini-taller en casa</strong>
+            <p class="muted">Necesitarás tapas limpias, pegamento fuerte, una base de cartón o madera, y barniz opcional. Fija las tapas creando patrones, luego barniza para mayor durabilidad.</p>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Calculadora simple</strong>
+            <p class="muted">Introduce cuántas tapas recoges y obtén una estimación de peso y volumen aproximado (estimación muy general).</p>
+            <form class="collect-form" onsubmit="event.preventDefault(); calcCaps()">
+              <input id="caps-count" type="number" min="0" placeholder="# tapas" />
+              <button type="submit">Calcular</button>
+            </form>
+            <p id="calc-result" class="muted" style="margin-top:8px"></p>
+          </div>
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <h2>Galería</h2>
+          <p class="muted">Ejemplos visuales: recolección, clasificación y productos hechos con material reciclado.</p>
+          <div class="gallery">
+            <img src="https://source.unsplash.com/600x400/?bottlecaps" alt="Tapas en mano" class="responsive" onclick="openModal(this.src)" />
+            <img src="https://source.unsplash.com/600x400/?plasticcaps" alt="Montón de tapas" class="responsive" onclick="openModal(this.src)" />
+            <img src="https://source.unsplash.com/600x400/?recycle,plastic" alt="Proceso de reciclaje" class="responsive" onclick="openModal(this.src)" />
+          </div>
+        </article>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>¿Dónde dejar las tapas?</h3>
+          <p class="muted">Busca puntos de acopio en tu ciudad: escuelas, ONG o centros de reciclaje. Algunas campañas recogen tapas para proyectos sociales.</p>
+          <p style="font-size:14px;color:#0b8457">Consejo: etiqueta tu bolsa con ciudad/comunidad para facilitar la logística.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Área para el juego</h3>
+          <p class="muted">A continuación hay un espacio reservado para que pegues el enlace de un juego educativo relacionado con reciclaje. Esto puede usarse en eventos escolares o campañas.</p>
+          <div class="game-space">
+            <!-- Para insertar tu enlace, reemplaza el href="#" por la URL del juego. -->
+            <p id="game-text">Enlace del juego: <em>https://play.blooket.com/play?hwId=68fd665b217783b1958f23d0
+              </em></p>
+            <a id="game-link" href="#" target="_blank" rel="noopener noreferrer" class="btn">Abrir juego</a>
+            <p style="font-size:12px;margin-top:8px" class="muted">(Reemplaza el atributo href del enlace con la URL del juego.)</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Contacto / Convocatoria</h3>
+          <p class="muted">¿Quieres organizar una jornada de recolección? Crea un evento local, comparte en redes y pide puntos de acopio. Las autoridades locales o el servicio de aseo público pueden colaborar.</p>
+        </div>
+
+      </aside>
+    </section>
+
+    <section style="margin-top:22px">
+      <div class="card">
+        <h2>Buenas prácticas y FAQs</h2>
+        <dl>
+          <dt><strong>¿Debo separar el sello de aluminio de la tapa?</strong></dt>
+          <dd class="muted">Sí. Si la tapa tiene inserciones metálicas, sepáralas para facilitar el reciclaje.</dd>
+          <dt><strong>¿Lavar las tapas es necesario?</strong></dt>
+          <dd class="muted">Basta con enjuagarlas: eliminar restos de comida o bebida es suficiente.</dd>
+          <dt><strong>¿Puedo llevar tapas a un punto de reciclaje común?</strong></dt>
+          <dd class="muted">Depende del punto. Algunos aceptan las tapas junto con plásticos, otros piden entrega separada.</dd>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container muted">Página generada como recurso educativo. Sustituye imágenes por tus fotos locales si quieres personalizarla.</div>
+  </footer>
+
+  <div id="img-modal" class="modal" onclick="closeModal()"><img id="modal-img" src="" alt="Imagen ampliada"/></div>
+
+  <script>
+    function togglePanel(i){
+      const panels = document.querySelectorAll('.panel');
+      panels[i].style.display = (panels[i].style.display === 'block') ? 'none' : 'block';
+    }
+
+    function openModal(src){
+      document.getElementById('modal-img').src = src;
+      document.getElementById('img-modal').style.display = 'flex';
+    }
+    function closeModal(){ document.getElementById('img-modal').style.display = 'none'; }
+
+    function calcCaps(){
+      const count = Number(document.getElementById('caps-count').value) || 0;
+      // estimación general: 1 tapa ~ 2 gramos (varía por tipo)
+      const grams = (count * 2).toFixed(0);
+      const kg = (grams/1000).toFixed(2);
+      const volumeLiters = (count * 0.4 / 1000).toFixed(2); // estimación muy general
+      document.getElementById('calc-result').textContent = `Aproximadamente ${grams} g (${kg} kg) — volumen estimado: ${volumeLiters} L.`;
+    }
+
+    // Helper: función para insertar el enlace del juego dinámicamente.
+    // Uso: setGameLink('https://ejemplo.com/juego')
+    function setGameLink(url, label){
+      const a = document.getElementById('game-link');
+      const text = document.getElementById('game-text');
+      a.href = url;
+      a.textContent = label || 'Abrir juego';
+      text.innerHTML = `Enlace del juego: <a href="${url}" target="_blank" rel="noopener noreferrer">${url}</a>`;
+    }
+
+    // Ejemplo: si quieres que el enlace esté ya puesto, llama:
+    // setGameLink('https://tu-juego-ejemplo.com','Juego educativo sobre reciclaje');
+  </script>
+</body>
+</html>
